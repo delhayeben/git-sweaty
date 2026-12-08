@@ -29352,7 +29352,7 @@
     {
       "date": "2026-12-06",
       "hour": 14,
-      "name": "Afternoon Ride",
+      "name": "L\u2019excuse pour la bi\u00e8re",
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/21251450557",
@@ -53259,7 +53259,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:19:08.725887+00:00",
+  "generated_at": "2026-12-08T04:11:08.430105+00:00",
   "other_bucket": "OtherSports",
   "repo": "delhayeben/git-sweaty",
   "source": "strava",
