@@ -42417,5 +42417,31 @@
     "start_date_local": "2026-12-06T17:19:22Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 12843.2,
+    "elevation_gain": 200.0,
+    "id": "21269638387",
+    "moving_time": 1940.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T08:25:35Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 7022.5,
+    "elevation_gain": 30.0,
+    "id": "21274619536",
+    "moving_time": 845.0,
+    "name": "Afternoon Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T16:12:39Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
