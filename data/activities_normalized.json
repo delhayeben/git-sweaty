@@ -42443,5 +42443,18 @@
     "start_date_local": "2026-12-08T16:12:39Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 4526.1,
+    "elevation_gain": 45.1,
+    "id": "21412216735",
+    "moving_time": 3349.0,
+    "name": "Afternoon Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-20T16:25:34Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
