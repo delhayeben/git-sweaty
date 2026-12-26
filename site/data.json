@@ -29393,6 +29393,105 @@
       "type": "Hike",
       "url": "https://www.strava.com/activities/21412216735",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 16,
+      "name": "Stretch \u2013 Leg Focus Routine",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474895166",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 18,
+      "name": "Stretch \u2013 Glutes & Groin Focus",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474901539",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 17,
+      "name": "Strength \u2013 Core Focus",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21474908278",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 18,
+      "name": "Stretch \u2013 Whole Body Sequence",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474916319",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 18,
+      "name": "Strength \u2013 Leg Focus",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21474924118",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 21,
+      "name": "Stretch \u2013 Calf & Ankle Focus",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474929212",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 17,
+      "name": "Stretch \u2013 Hip Opener",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474933798",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 17,
+      "name": "Stretch \u2013 Spine Reset",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474940444",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 11,
+      "name": "MyWhoosh - Rolling Tempo",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21471118721",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 15,
+      "name": "Strength \u2013 Whole Body",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21474945997",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 15,
+      "name": "Stretch \u2013 Whole Body Sequence",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21474951215",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53290,6 +53389,15 @@
           "distance": 24216.7,
           "elevation_gain": 67.0,
           "moving_time": 2732.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21471118721"
+          ],
+          "count": 1,
+          "distance": 10764.4,
+          "elevation_gain": 159.0,
+          "moving_time": 1804.0
         }
       },
       "Walk": {
@@ -53302,10 +53410,96 @@
           "elevation_gain": 561.0,
           "moving_time": 9038.0
         }
+      },
+      "WeightTraining": {
+        "2026-12-22": {
+          "activity_ids": [
+            "21474908278"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1980.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21474924118"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1980.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21474945997"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1980.0
+        }
+      },
+      "Yoga": {
+        "2026-12-20": {
+          "activity_ids": [
+            "21474895166"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21474901539"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21474916319"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21474929212"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21474933798",
+            "21474940444"
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1680.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21474951215"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
+        }
       }
     }
   },
-  "generated_at": "2026-12-25T20:28:57.274956+00:00",
+  "generated_at": "2026-12-26T19:21:03.231324+00:00",
   "other_bucket": "OtherSports",
   "repo": "delhayeben/git-sweaty",
   "source": "strava",
@@ -53350,9 +53544,17 @@
       "accent": "#d6ff6b",
       "label": "Walk"
     },
+    "WeightTraining": {
+      "accent": "#ff71ce",
+      "label": "Weight Training"
+    },
     "Workout": {
       "accent": "#ff8a5b",
       "label": "Other Workout"
+    },
+    "Yoga": {
+      "accent": "#f15bb5",
+      "label": "Yoga"
     }
   },
   "types": [
@@ -53366,7 +53568,9 @@
     "Swim",
     "VirtualRide",
     "Walk",
-    "Workout"
+    "WeightTraining",
+    "Workout",
+    "Yoga"
   ],
   "units": {
     "distance": "km",
