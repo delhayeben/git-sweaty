@@ -42599,5 +42599,31 @@
     "start_date_local": "2026-12-26T15:58:00Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 13800.4,
+    "elevation_gain": 76.0,
+    "id": "21483364951",
+    "moving_time": 1810.0,
+    "name": "MyWhoosh - Step It Up",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T11:36:11Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21483877143",
+    "moving_time": 1020.0,
+    "name": "Stretch \u2013 Leg Focus Routine",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-27T12:14:00Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
