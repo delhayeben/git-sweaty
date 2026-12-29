@@ -42625,5 +42625,31 @@
     "start_date_local": "2026-12-27T12:14:00Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21496284118",
+    "moving_time": 1980.0,
+    "name": "Strength \u2013 Core Focus",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-28T12:59:00Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21496289766",
+    "moving_time": 840.0,
+    "name": "Stretch \u2013 Tension Release",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-28T13:32:00Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]

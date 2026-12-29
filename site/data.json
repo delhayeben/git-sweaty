@@ -29510,6 +29510,24 @@
       "type": "Yoga",
       "url": "https://www.strava.com/activities/21483877143",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 12,
+      "name": "Strength \u2013 Core Focus",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21496284118",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 13,
+      "name": "Stretch \u2013 Tension Release",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21496289766",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53465,6 +53483,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1980.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21496284118"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1980.0
         }
       },
       "Yoga": {
@@ -53531,11 +53558,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1020.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21496289766"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
         }
       }
     }
   },
-  "generated_at": "2026-12-27T19:33:06.242532+00:00",
+  "generated_at": "2026-12-29T00:08:24.568332+00:00",
   "other_bucket": "OtherSports",
   "repo": "delhayeben/git-sweaty",
   "source": "strava",
