@@ -42651,5 +42651,57 @@
     "start_date_local": "2026-12-28T13:32:00Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 2234.1,
+    "elevation_gain": 64.6,
+    "id": "21508791722",
+    "moving_time": 1634.0,
+    "name": "Afternoon Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-29T13:16:58Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 26827.3,
+    "elevation_gain": 428.0,
+    "id": "21510771616",
+    "moving_time": 3786.0,
+    "name": "Ardenne",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-29T15:12:19Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 3637.4,
+    "elevation_gain": 89.6,
+    "id": "21512436111",
+    "moving_time": 1424.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T17:59:35Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21514225256",
+    "moving_time": 900.0,
+    "name": "Stretch \u2013 Dynamic Active Routine",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-29T20:56:00Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
