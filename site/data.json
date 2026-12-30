@@ -29564,6 +29564,33 @@
       "type": "Yoga",
       "url": "https://www.strava.com/activities/21514225256",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 12,
+      "name": "Strength \u2013 Leg Focus",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21521205310",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 14,
+      "name": "Stretch \u2013 Hamstring & Quad Focus",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21522505491",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21525261761",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53234,6 +53261,15 @@
           "distance": 3637.4,
           "elevation_gain": 89.6,
           "moving_time": 1424.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21525261761"
+          ],
+          "count": 1,
+          "distance": 4533.7,
+          "elevation_gain": 95.7,
+          "moving_time": 1770.0
         }
       },
       "VirtualRide": {
@@ -53555,6 +53591,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1980.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21521205310"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1800.0
         }
       },
       "Yoga": {
@@ -53639,11 +53684,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 900.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21522505491"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 840.0
         }
       }
     }
   },
-  "generated_at": "2026-12-29T21:47:09.078188+00:00",
+  "generated_at": "2026-12-30T23:23:17.510391+00:00",
   "other_bucket": "OtherSports",
   "repo": "delhayeben/git-sweaty",
   "source": "strava",

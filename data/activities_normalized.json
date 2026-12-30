@@ -42703,5 +42703,44 @@
     "start_date_local": "2026-12-29T20:56:00Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21521205310",
+    "moving_time": 1800.0,
+    "name": "Strength \u2013 Leg Focus",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-30T12:54:00Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21522505491",
+    "moving_time": 840.0,
+    "name": "Stretch \u2013 Hamstring & Quad Focus",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-30T14:59:00Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 4533.7,
+    "elevation_gain": 95.7,
+    "id": "21525261761",
+    "moving_time": 1770.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T18:40:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
