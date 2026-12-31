@@ -42742,5 +42742,31 @@
     "start_date_local": "2026-12-30T18:40:46Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 34838.3,
+    "elevation_gain": 642.0,
+    "id": "21533325666",
+    "moving_time": 4961.0,
+    "name": "Ardenne #2",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-31T11:47:52Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21536262778",
+    "moving_time": 900.0,
+    "name": "Stretch \u2013 Glutes & Groin Focus",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-31T16:37:00Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]

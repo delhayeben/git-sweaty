@@ -29591,6 +29591,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21525261761",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 11,
+      "name": "Ardenne #2",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21533325666",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 16,
+      "name": "Stretch \u2013 Glutes & Groin Focus",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21536262778",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53223,6 +53241,15 @@
           "distance": 26827.3,
           "elevation_gain": 428.0,
           "moving_time": 3786.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21533325666"
+          ],
+          "count": 1,
+          "distance": 34838.3,
+          "elevation_gain": 642.0,
+          "moving_time": 4961.0
         }
       },
       "Run": {
@@ -53693,11 +53720,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 840.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21536262778"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 900.0
         }
       }
     }
   },
-  "generated_at": "2026-12-30T23:23:17.510391+00:00",
+  "generated_at": "2026-12-31T21:17:19.952164+00:00",
   "other_bucket": "OtherSports",
   "repo": "delhayeben/git-sweaty",
   "source": "strava",
