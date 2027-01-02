@@ -42781,5 +42781,31 @@
     "start_date_local": "2027-01-01T16:47:00Z",
     "type": "Yoga",
     "year": 2027
+  },
+  {
+    "date": "2027-01-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21559780192",
+    "moving_time": 1980.0,
+    "name": "Strength \u2013 Whole Body",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2027-01-02T16:49:00Z",
+    "type": "WeightTraining",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21559785680",
+    "moving_time": 900.0,
+    "name": "Stretch \u2013 Dynamic Active Routine",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2027-01-02T17:32:00Z",
+    "type": "Yoga",
+    "year": 2027
   }
 ]

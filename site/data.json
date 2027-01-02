@@ -29618,6 +29618,24 @@
       "type": "Yoga",
       "url": "https://www.strava.com/activities/21546554255",
       "year": 2027
+    },
+    {
+      "date": "2027-01-02",
+      "hour": 16,
+      "name": "Strength \u2013 Whole Body",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21559780192",
+      "year": 2027
+    },
+    {
+      "date": "2027-01-02",
+      "hour": 17,
+      "name": "Stretch \u2013 Dynamic Active Routine",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://www.strava.com/activities/21559785680",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -53742,6 +53760,17 @@
       }
     },
     "2027": {
+      "WeightTraining": {
+        "2027-01-02": {
+          "activity_ids": [
+            "21559780192"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1980.0
+        }
+      },
       "Yoga": {
         "2027-01-01": {
           "activity_ids": [
@@ -53751,11 +53780,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 900.0
+        },
+        "2027-01-02": {
+          "activity_ids": [
+            "21559785680"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 900.0
         }
       }
     }
   },
-  "generated_at": "2027-01-01T21:39:15.533617+00:00",
+  "generated_at": "2027-01-02T19:56:20.454465+00:00",
   "other_bucket": "OtherSports",
   "repo": "delhayeben/git-sweaty",
   "source": "strava",
